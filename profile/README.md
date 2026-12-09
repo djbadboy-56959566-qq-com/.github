@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=180&section=header&text=djkyc-organization&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="djkyc-organization" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=TVBoxOSC+%7C+DjMihomo+%7C+DjSingBox;Cloudflare+%E4%BC%98%E9%80%89+%7C+Serv00+%E8%87%AA%E5%8A%A8%E7%BB%AD%E6%9C%9F;IPTV+%7C+%E7%BD%91%E7%BB%9C%E5%B7%A5%E5%85%B7+%7C+%E5%BC%80%E6%BA%90%E5%B0%8F%E5%B7%A5%E5%85%B7)](https://github.com/djbadboy-56959566-qq-com)
+<p align="center">TVBoxOSC · DjMihomo · DjSingBox · Cloudflare 优选 · Serv00 自动续期</p>
 
 ![Repos](https://img.shields.io/badge/Repos-62-0ea5e9?style=flat-square)
 ![Members](https://img.shields.io/badge/Members-3-6366f1?style=flat-square)
